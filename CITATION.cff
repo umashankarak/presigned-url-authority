@@ -1,0 +1,20 @@
+cff-version: 1.2.0
+message: "If you use this code or data, please cite it as below."
+type: dataset
+title: "Replication package: Scoped Keys, Unbounded Uploads: An Empirical Study of Amazon S3 Presigned URL Authority in Open-Source Code"
+authors:
+  - family-names: Kalaiah
+    given-names: Umashankara
+    affiliation: "Independent Researcher, McLean, VA, USA"
+    orcid: "https://orcid.org/0009-0000-5030-6751"
+version: "1.2"
+date-released: 2026-12-09
+license:
+  - MIT
+  - CC-BY-4.0
+repository-code: "https://github.com/umashankarak/presigned-url-authority"
+keywords:
+  - Amazon S3
+  - presigned URL
+  - cloud security
+  - empirical software engineering

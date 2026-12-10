@@ -1,0 +1,26 @@
+{
+  "title": "Replication package: Scoped Keys, Unbounded Uploads: An Empirical Study of Amazon S3 Presigned URL Authority in Open-Source Code",
+  "upload_type": "dataset",
+  "description": "<p>Code, codebook and de-identified coded data for the study \"Scoped Keys, Unbounded Uploads: An Empirical Study of Amazon S3 Presigned URL Authority in Open-Source Code\" (Kalaiah, 2026). The study codes 621 presigned-URL generation sites from public GitHub code in eight languages and reproduces each authority pattern on an author-owned S3 bucket.</p><p>The package lets readers recompute every number in the Results section, recompute coding reliability (Cohen's kappa) from the second coder's independent codes, regenerate the figures, rerun the SDK checks without an AWS account, and rerun the ground-truth validation on their own AWS account. See README.md and CODEBOOK.md.</p><p>Licensing: code is under the MIT License; data files and the codebook are under CC BY 4.0.</p>",
+  "creators": [
+    {
+      "name": "Kalaiah, Umashankara",
+      "affiliation": "Independent Researcher, McLean, VA, USA",
+      "orcid": "0009-0000-5030-6751"
+    }
+  ],
+  "license": "cc-by-4.0",
+  "access_right": "open",
+  "keywords": [
+    "Amazon S3",
+    "presigned URL",
+    "cloud security",
+    "authorization",
+    "least privilege",
+    "empirical software engineering",
+    "mining software repositories",
+    "AWS SDK"
+  ],
+  "language": "eng",
+  "version": "1.2"
+}
